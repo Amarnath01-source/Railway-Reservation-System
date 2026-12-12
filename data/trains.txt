@@ -1,0 +1,4 @@
+12001|Coastal Express|Bhubaneswar|Chennai|100|100|650
+12801|Odisha Express|Bhubaneswar|New Delhi|120|119|950
+18477|Utkal Express|Puri|Haridwar|80|80|720
+26631|Manchurian Express|BBSR(bhubaneshwar)|Jatni|60|60|30
